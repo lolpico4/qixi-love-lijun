@@ -1,0 +1,32 @@
+{
+  "name": "qixi-festival-website",
+  "version": "1.0.0",
+  "description": "浪漫的七夕情人节主题网页",
+  "main": "index.html",
+  "scripts": {
+    "start": "http-server -p 8000 -o",
+    "dev": "http-server -p 3000 -o",
+    "build": "echo 'Static site - no build needed'",
+    "deploy": "echo 'Please refer to deployment guide in README.md'"
+  },
+  "keywords": [
+    "七夕",
+    "情人节",
+    "valentine",
+    "romantic",
+    "chinese-festival",
+    "qixi",
+    "love",
+    "website"
+  ],
+  "author": "Qoder AI Assistant",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "your-repository-url"
+  },
+  "homepage": "your-deployment-url"
+}

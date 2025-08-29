@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>致我最爱的丽君 - 七夕表白</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Noto+Sans+SC:wght@300;400;700&display=swap" rel="stylesheet">
+    <meta name="description" content="浪漫七夕，牛郎织女的爱情故事">
+    <meta name="keywords" content="七夕,情人节,浪漫,爱情">
+</head>
+<body>
+    <!-- 背景星空 -->
+    <div class="stars-container">
+        <div class="stars"></div>
+        <div class="stars2"></div>
+        <div class="stars3"></div>
+    </div>
+
+    <!-- 主要内容区 -->
+    <main class="main-content">
+        <!-- 标题区域 -->
+        <header class="hero-section">
+            <h1 class="main-title fade-in">致我最爱的丽君</h1>
+            <p class="subtitle fade-in">愿与你共度每一个七夕</p>
+            <div class="love-photo">
+                <img src="lijun.jpg" alt="我最爱的丽君" class="girlfriend-photo fade-in">
+                <div class="photo-text">我心中最美的女孩</div>
+            </div>
+            <div class="date-display fade-in">
+                <span id="current-date"></span>
+            </div>
+        </header>
+
+        <!-- 表白告白区域 -->
+        <section class="poem-section">
+            <div class="poem-container slide-up">
+                <h2>我想对你说</h2>
+                <div class="poem-text">
+                    <p>「丽君，遇见你是我这辈子最美好的事」</p>
+                    <p>「这几个月的相伴，让我明白什么是真爱」</p>
+                    <p>「愿我们的爱情像牛郎织女一样永恒」</p>
+                    <p class="author">—— 来自最爱你的人</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 互动区域 -->
+        <section class="interactive-section">
+            <div class="love-counter slide-up">
+                <h3>我对丽君的爱</h3>
+                <div class="heart-display">
+                    <div class="heart" id="heart-icon">💖</div>
+                    <div class="love-count" id="love-count">520</div>
+                </div>
+                <button class="love-button" id="love-btn">表达爱意</button>
+                <div class="love-meter">
+                    <div class="love-bar" id="love-bar"></div>
+                    <span class="love-text">爱意值：无限大 ∞</span>
+                </div>
+            </div>
+
+            <!-- 告白信箱区域 -->
+            <div class="wish-section slide-up">
+                <h3>给丽君的情话</h3>
+                <div class="wish-container">
+                    <textarea id="wish-input" placeholder="写下你想对丽君说的话..."></textarea>
+                    <button id="make-wish-btn" class="wish-button">发送爱意</button>
+                </div>
+                <div class="wishes-display" id="wishes-display"></div>
+            </div>
+        </section>
+
+        <!-- 我们的爱情故事 -->
+        <section class="festival-info slide-up">
+            <h3>我们的爱情时光</h3>
+            <div class="info-grid">
+                <div class="info-card">
+                    <h4>相遇的美好</h4>
+                    <p>那一刻，你的微笑照亮了我的世界。从那时起，我就知道你是我要等待的人。</p>
+                </div>
+                <div class="info-card">
+                    <h4>相恋的甜蜜</h4>
+                    <p>这几个月的相伴，每一天都充满了惊喜。你的每一个表情，都是我心中最珍贵的回忆。</p>
+                </div>
+                <div class="info-card">
+                    <h4>未来的约定</h4>
+                    <p>我想与你共度更多的七夕，想与你看遍世界的美好，想与你白头到老。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 浪漫告白时刻 -->
+        <section class="romantic-moments">
+            <h3>我想和你一起做的事</h3>
+            <div class="moments-container">
+                <div class="moment-card">
+                    <div class="moment-icon">🌅</div>
+                    <h4>看日出日落</h4>
+                    <p>想和你一起看每一个美丽的日出，陪你度过每一个温柔的黄昏</p>
+                </div>
+                <div class="moment-card">
+                    <div class="moment-icon">🎬</div>
+                    <h4>看电影吃爆米花</h4>
+                    <p>想和你一起窝在沙发上看喜欢的电影，分享同一桶爆米花</p>
+                </div>
+                <div class="moment-card">
+                    <div class="moment-icon">✈️</div>
+                    <h4>环游世界</h4>
+                    <p>想牵着你的手走遍世界的每一个角落，创造属于我们的回忆</p>
+                </div>
+                <div class="moment-card">
+                    <div class="moment-icon">💍</div>
+                    <h4>给你最好的未来</h4>
+                    <p>想给你一个温暖的家，让你做世界上最幸福的女孩</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 给丽君的专属留言板 -->
+        <section class="special-message-board">
+            <div class="message-board slide-up">
+                <h3>写给丽君的话</h3>
+                <div class="message-content">
+                    <div class="message-item">
+                        <span class="message-emoji">💝</span>
+                        <p>丽君，遇见你是我这辈子最美好的意外</p>
+                    </div>
+                    <div class="message-item">
+                        <span class="message-emoji">🌟</span>
+                        <p>你的笑容比星星还要闪亮，比阳光还要温暖</p>
+                    </div>
+                    <div class="message-item">
+                        <span class="message-emoji">💖</span>
+                        <p>这几个月的每一天，都因为有你而变得特别</p>
+                    </div>
+                    <div class="message-item">
+                        <span class="message-emoji">🌈</span>
+                        <p>你就是我生命中最美的彩虹</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2024 七夕表白特别页面 | 特意制作给最爱的丽君</p>
+            <div class="footer-hearts">💖 我爱你，丽君 💖</div>
+            <div class="special-message">
+                <p>这个网页是我精心为你制作的表白页面</p>
+                <p>希望你能喜欢 ❤️</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 飘落的花瓣 -->
+    <div class="petals-container" id="petals-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
